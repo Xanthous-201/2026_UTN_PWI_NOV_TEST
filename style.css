@@ -1,0 +1,65 @@
+/* Configuracion General*/
+body {background-color: #18191B;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 840px;
+    margin: 30px auto;
+}
+
+/* Título */
+h2 {
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 26px;
+}
+
+/* Lista completa */
+.lista {
+    border: 1px solid #44484f;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+/* Cada fila */
+.fila {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 17px;
+    border-bottom: 1px solid #44484f;
+}
+
+
+
+/* Información izquierda */
+.informacion {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 5px;
+}
+
+
+/* Nombre del repositorio */
+.repositorio {
+    font-size: 14px;
+    color: #c9cdd3;
+}
+
+/* Enlaces */
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Fecha */
+.fecha {
+    color: #b9c0cc;
+    font-size: 14px;
+    white-space: nowrap;
+}
